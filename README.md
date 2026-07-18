@@ -137,7 +137,7 @@ This platform bridges that gap.
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/bluecarbon-ledger.git
+git clone https://github.com/123Lasya/bluecarbon-ledger.git
 cd bluecarbon-ledger
 ```
 
@@ -226,8 +226,3 @@ Lasya Mandadapu
 
 Computer Science Student  
 
----
-
-# ⭐ Support
-
-If you found this project interesting, consider giving it a ⭐ on GitHub!
